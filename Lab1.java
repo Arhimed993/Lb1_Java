@@ -7,47 +7,47 @@ public class Lab1 {
     // ========== ЗАДАНИЕ 1 ==========
     
     // Задача 6
-    public static boolean isUpperCase(char x) {
+    public boolean isUpperCase(char x) {
         return x >= 'A' && x <= 'Z';
     }
     
     // Задача 7
-    public static boolean isInRange(int a, int b, int num) {
+    public boolean isInRange(int a, int b, int num) {
         int min = Math.min(a, b);
         int max = Math.max(a, b);
         return num >= min && num <= max;
     }
     
     // Задача 8
-    public static boolean isDivisor(int a, int b) {
+    public boolean isDivisor(int a, int b) {
         return (a != 0 && b % a == 0) || (b != 0 && a % b == 0);
     }
     
     // Задача 9
-    public static boolean isEqual(int a, int b, int c) {
+    public boolean isEqual(int a, int b, int c) {
         return a == b && b == c;
     }
     
     // Задача 10
-    public static int lastNumSum(int a, int b) {
+    public int lastNumSum(int a, int b) {
         return (a % 10) + (b % 10);
     }
     
     // ========== ЗАДАНИЕ 2 ==========
     
     // Задача 6
-    public static boolean sum3(int x, int y, int z) {
+    public boolean sum3(int x, int y, int z) {
         return x + y == z || x + z == y || y + z == x;
     }
     
     // Задача 7
-    public static int sum2(int x, int y) {
+    public int sum2(int x, int y) {
         int sum = x + y;
         return (sum >= 10 && sum <= 19) ? 20 : sum;
     }
     
     // Задача 8
-    public static String age(int x) {
+    public String age(int x) {
         if (x % 10 == 1 && x % 100 != 11) {
             return x + " год";
         } else if ((x % 10 == 2 || x % 10 == 3 || x % 10 == 4) && 
@@ -59,7 +59,7 @@ public class Lab1 {
     }
     
     // Задача 9
-    public static String day(int x) {
+    public String day(int x) {
         switch (x) {
             case 1: return "понедельник";
             case 2: return "вторник";
@@ -72,34 +72,10 @@ public class Lab1 {
         }
     }
     
-    // // Задача 10
-    //     public static void printDays(String x) {
-    //         switch (x) {
-    //             case "понедельник":
-    //                 System.out.print("понедельник ");
-    //             case "вторник":
-    //                 System.out.print("вторник ");
-    //             case "среда":
-    //                 System.out.print("среда ");
-    //             case "четверг":
-    //                 System.out.print("четверг ");
-    //             case "пятница":
-    //                 System.out.print("пятница ");
-    //             case "суббота":
-    //                 System.out.print("суббота ");
-    //             case "воскресенье":
-    //                 System.out.print("воскресенье");
-    //                 break;
-    //             default:
-    //                 System.out.print("это не день недели");
-    //         }
-    //         System.out.println();
-    //     }
-    
     // ========== ЗАДАНИЕ 3 ==========
     
     // Задача 6
-    public static boolean equalNum(int x) {
+    public boolean equalNum(int x) {
         if (x < 10) return true;
         
         int lastDigit = x % 10;
@@ -115,7 +91,7 @@ public class Lab1 {
     }
     
     // Задача 7
-    public static void square(int x) {
+    public void square(int x) {
         for (int i = 0; i < x; i++) {
             for (int j = 0; j < x; j++) {
                 System.out.print("*");
@@ -125,7 +101,7 @@ public class Lab1 {
     }
     
     // Задача 8
-    public static void leftTriangle(int x) {
+    public void leftTriangle(int x) {
         for (int i = 1; i <= x; i++) {
             for (int j = 0; j < i; j++) {
                 System.out.print("*");
@@ -135,7 +111,7 @@ public class Lab1 {
     }
     
     // Задача 9
-    public static void rightTriangle(int x) {
+    public void rightTriangle(int x) {
         for (int i = 1; i <= x; i++) {
             // Пробелы
             for (int j = 0; j < x - i; j++) {
@@ -150,7 +126,7 @@ public class Lab1 {
     }
     
     // Задача 10
-    public static void guessGame() {
+    public void guessGame() {
         Random random = new Random();
         Scanner scanner = new Scanner(System.in);
         
@@ -176,7 +152,7 @@ public class Lab1 {
     // ========== ЗАДАНИЕ 4 ==========
     
     // Задача 6
-    public static void reverse(int[] arr) {
+    public void reverse(int[] arr) {
         for (int i = 0; i < arr.length / 2; i++) {
             int temp = arr[i];
             arr[i] = arr[arr.length - 1 - i];
@@ -185,7 +161,7 @@ public class Lab1 {
     }
     
     // Задача 7
-    public static int[] reverseBack(int[] arr) {
+    public int[] reverseBack(int[] arr) {
         int[] result = new int[arr.length];
         for (int i = 0; i < arr.length; i++) {
             result[i] = arr[arr.length - 1 - i];
@@ -194,7 +170,7 @@ public class Lab1 {
     }
     
     // Задача 8
-    public static int[] concat(int[] arr1, int[] arr2) {
+    public int[] concat(int[] arr1, int[] arr2) {
         int[] result = new int[arr1.length + arr2.length];
         System.arraycopy(arr1, 0, result, 0, arr1.length);
         System.arraycopy(arr2, 0, result, arr1.length, arr2.length);
@@ -202,7 +178,7 @@ public class Lab1 {
     }
     
     // Задача 9
-    public static int[] findAll(int[] arr, int x) {
+    public int[] findAll(int[] arr, int x) {
         int count = 0;
         for (int num : arr) {
             if (num == x) count++;
@@ -219,7 +195,7 @@ public class Lab1 {
     }
     
     // Задача 10
-    public static int[] deleteNegative(int[] arr) {
+    public int[] deleteNegative(int[] arr) {
         int count = 0;
         for (int num : arr) {
             if (num >= 0) count++;
@@ -237,7 +213,7 @@ public class Lab1 {
     
     // ========== ВСПОМОГАТЕЛЬНЫЕ МЕТОДЫ ==========
     
-    private static int getValidIntInput(Scanner scanner, int min, int max) {
+    private int getValidIntInput(Scanner scanner, int min, int max) {
         while (true) {
             try {
                 int input = scanner.nextInt();
@@ -253,191 +229,250 @@ public class Lab1 {
         }
     }
     
-    // private static String getValidDayInput(Scanner scanner) {
-    //     String[] days = {"понедельник", "вторник", "среда", "четверг", "пятница", "суббота", "воскресенье"};
+    private int[] getIntArrayInput(Scanner scanner, String prompt) {
+        System.out.print(prompt);
+        int size = scanner.nextInt();
+        int[] arr = new int[size];
         
-    //     // Очистка буфера после предыдущего ввода
-    //     if (scanner.hasNextLine()) {
-    //         scanner.nextLine();
-    //     }
-        
-    //     while (true) {
-    //         System.out.print("Введите день недели: ");
-    //         String input = scanner.nextLine().trim().toLowerCase();
-            
-    //         for (String day : days) {
-    //             if (day.equals(input)) {
-    //                 return input;
-    //             }
-    //         }
-    //         System.out.println("Неверный день недели. Допустимые значения: понедельник, вторник, среда, четверг, пятница, суббота, воскресенье");
-    //     }
-    // }
+        System.out.println("Введите " + size + " элементов массива:");
+        for (int i = 0; i < size; i++) {
+            System.out.print("Элемент " + (i + 1) + ": ");
+            arr[i] = scanner.nextInt();
+        }
+        return arr;
+    }
+    
+    private void printMenu() {
+        System.out.println("\n=== МЕНЮ ВЫБОРА ЗАДАЧ ===");
+        System.out.println("Формат: XY, где X - номер задания, Y - номер задачи");
+        System.out.println("Например: 16 - Задание 1 Задача 6, 27 - Задание 2 Задача 7");
+        System.out.println();
+        System.out.println("Доступные задачи:");
+        System.out.println("Задание 1: 16, 17, 18, 19, 110");
+        System.out.println("Задание 2: 26, 27, 28, 29");
+        System.out.println("Задание 3: 36, 37, 38, 39, 310");
+        System.out.println("Задание 4: 46, 47, 48, 49, 410");
+        System.out.println("0 - Выход");
+        System.out.print("Выберите задачу: ");
+    }
     
     // ========== ГЛАВНЫЙ МЕТОД ==========
     
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        Lab1 lab1 = new Lab1();
         
         System.out.println("=== ЛАБОРАТОРНАЯ РАБОТА №1 ===");
         System.out.println("Анянов Кирилл ИТ-4");
         System.out.println("Вариант 2");
-        System.out.println();
         
-        // Задание 1
-        System.out.println("=== ЗАДАНИЕ 1 ===");
+        while (true) {
+            lab1.printMenu();
+            int choice;
+            try {
+                choice = scanner.nextInt();
+            } catch (Exception e) {
+                System.out.println("Ошибка ввода! Введите число.");
+                scanner.next();
+                continue;
+            }
+            
+            if (choice == 0) {
+                System.out.println("Выход из программы.");
+                break;
+            }
+            
+            System.out.println("\n" + "=" .repeat(50));
+            
+            switch (choice) {
+                // Задание 1
+                case 16:
+                    System.out.println("Задача 6 - Большая буква:");
+                    System.out.print("Введите символ: ");
+                    char ch = scanner.next().charAt(0);
+                    System.out.println("isUpperCase('" + ch + "'): " + lab1.isUpperCase(ch));
+                    break;
+                    
+                case 17:
+                    System.out.println("Задача 7 - Диапазон:");
+                    System.out.print("Введите первое число диапазона: ");
+                    int a1 = scanner.nextInt();
+                    System.out.print("Введите второе число диапазона: ");
+                    int b1 = scanner.nextInt();
+                    System.out.print("Введите число для проверки: ");
+                    int num1 = scanner.nextInt();
+                    System.out.println("isInRange(" + a1 + ", " + b1 + ", " + num1 + "): " + lab1.isInRange(a1, b1, num1));
+                    break;
+                    
+                case 18:
+                    System.out.println("Задача 8 - Делитель:");
+                    System.out.print("Введите первое число: ");
+                    int a2 = scanner.nextInt();
+                    System.out.print("Введите второе число: ");
+                    int b2 = scanner.nextInt();
+                    System.out.println("isDivisor(" + a2 + ", " + b2 + "): " + lab1.isDivisor(a2, b2));
+                    break;
+                    
+                case 19:
+                    System.out.println("Задача 9 - Равенство:");
+                    System.out.print("Введите первое число: ");
+                    int a3 = scanner.nextInt();
+                    System.out.print("Введите второе число: ");
+                    int b3 = scanner.nextInt();
+                    System.out.print("Введите третье число: ");
+                    int c3 = scanner.nextInt();
+                    System.out.println("isEqual(" + a3 + ", " + b3 + ", " + c3 + "): " + lab1.isEqual(a3, b3, c3));
+                    break;
+                    
+                case 110:
+                    System.out.println("Задача 10 - Многократный вызов:");
+                    System.out.print("Введите первое число: ");
+                    int a4 = scanner.nextInt();
+                    System.out.print("Введите второе число: ");
+                    int b4 = scanner.nextInt();
+                    int result = lab1.lastNumSum(a4, b4);
+                    System.out.print("Введите третье число: ");
+                    int c4 = scanner.nextInt();
+                    result = lab1.lastNumSum(result, c4);
+                    System.out.print("Введите четвертое число: ");
+                    int d4 = scanner.nextInt();
+                    result = lab1.lastNumSum(result, d4);
+                    System.out.print("Введите пятое число: ");
+                    int e4 = scanner.nextInt();
+                    result = lab1.lastNumSum(result, e4);
+                    System.out.println("Многократный вызов: " + result);
+                    break;
+                
+                // Задание 2
+                case 26:
+                    System.out.println("Задача 6 - Тройная сумма:");
+                    System.out.print("Введите первое число: ");
+                    int x1 = scanner.nextInt();
+                    System.out.print("Введите второе число: ");
+                    int y1 = scanner.nextInt();
+                    System.out.print("Введите третье число: ");
+                    int z1 = scanner.nextInt();
+                    System.out.println("sum3(" + x1 + ", " + y1 + ", " + z1 + "): " + lab1.sum3(x1, y1, z1));
+                    break;
+                    
+                case 27:
+                    System.out.println("Задача 7 - Двойная сумма:");
+                    System.out.print("Введите первое число: ");
+                    int x2 = scanner.nextInt();
+                    System.out.print("Введите второе число: ");
+                    int y2 = scanner.nextInt();
+                    System.out.println("sum2(" + x2 + ", " + y2 + "): " + lab1.sum2(x2, y2));
+                    break;
+                    
+                case 28:
+                    System.out.println("Задача 8 - Возраст:");
+                    System.out.print("Введите возраст: ");
+                    int ageInput = scanner.nextInt();
+                    System.out.println("age(" + ageInput + "): " + lab1.age(ageInput));
+                    break;
+                    
+                case 29:
+                    System.out.println("Задача 9 - День недели:");
+                    System.out.print("Введите номер дня недели (1-7): ");
+                    int dayNum = scanner.nextInt();
+                    System.out.println("day(" + dayNum + "): " + lab1.day(dayNum));
+                    break;
+                
+                // Задание 3
+                case 36:
+                    System.out.println("Задача 6 - Одинаковость:");
+                    System.out.print("Введите число: ");
+                    int numInput = scanner.nextInt();
+                    System.out.println("equalNum(" + numInput + "): " + lab1.equalNum(numInput));
+                    break;
+                    
+                case 37:
+                    System.out.println("Задача 7 - Квадрат:");
+                    System.out.print("Введите размер квадрата: ");
+                    int size1 = scanner.nextInt();
+                    System.out.println("Квадрат " + size1 + "x" + size1 + ":");
+                    lab1.square(size1);
+                    break;
+                    
+                case 38:
+                    System.out.println("Задача 8 - Левый треугольник:");
+                    System.out.print("Введите высоту треугольника: ");
+                    int height1 = scanner.nextInt();
+                    System.out.println("Треугольник высотой " + height1 + ":");
+                    lab1.leftTriangle(height1);
+                    break;
+                    
+                case 39:
+                    System.out.println("Задача 9 - Правый треугольник:");
+                    System.out.print("Введите высоту треугольника: ");
+                    int height2 = scanner.nextInt();
+                    System.out.println("Треугольник высотой " + height2 + ":");
+                    lab1.rightTriangle(height2);
+                    break;
+                    
+                case 310:
+                    System.out.println("Задача 10 - Угадайка:");
+                    lab1.guessGame();
+                    break;
+                
+                // Задание 4
+                case 46:
+                    System.out.println("Задача 6 - Реверс:");
+                    int[] arr1 = lab1.getIntArrayInput(scanner, "Введите размер массива: ");
+                    System.out.println("Исходный массив: " + Arrays.toString(arr1));
+                    lab1.reverse(arr1);
+                    System.out.println("После reverse: " + Arrays.toString(arr1));
+                    break;
+                    
+                case 47:
+                    System.out.println("Задача 7 - Возвратный реверс:");
+                    int[] arr2 = lab1.getIntArrayInput(scanner, "Введите размер массива: ");
+                    int[] reversed = lab1.reverseBack(arr2);
+                    System.out.println("Исходный массив: " + Arrays.toString(arr2));
+                    System.out.println("После reverseBack: " + Arrays.toString(reversed));
+                    break;
+                    
+                case 48:
+                    System.out.println("Задача 8 - Объединение:");
+                    System.out.println("Первый массив:");
+                    int[] arr3 = lab1.getIntArrayInput(scanner, "Введите размер первого массива: ");
+                    System.out.println("Второй массив:");
+                    int[] arr4 = lab1.getIntArrayInput(scanner, "Введите размер второго массива: ");
+                    int[] concatenated = lab1.concat(arr3, arr4);
+                    System.out.println("arr1: " + Arrays.toString(arr3));
+                    System.out.println("arr2: " + Arrays.toString(arr4));
+                    System.out.println("concat: " + Arrays.toString(concatenated));
+                    break;
+                    
+                case 49:
+                    System.out.println("Задача 9 - Все вхождения:");
+                    int[] arr5 = lab1.getIntArrayInput(scanner, "Введите размер массива: ");
+                    System.out.print("Введите число для поиска: ");
+                    int searchNum = scanner.nextInt();
+                    int[] found = lab1.findAll(arr5, searchNum);
+                    System.out.println("Массив: " + Arrays.toString(arr5));
+                    System.out.println("Индексы числа " + searchNum + ": " + Arrays.toString(found));
+                    break;
+                    
+                case 410:
+                    System.out.println("Задача 10 - Удалить негатив:");
+                    int[] arr6 = lab1.getIntArrayInput(scanner, "Введите размер массива: ");
+                    int[] positive = lab1.deleteNegative(arr6);
+                    System.out.println("Исходный массив: " + Arrays.toString(arr6));
+                    System.out.println("Без отрицательных: " + Arrays.toString(positive));
+                    break;
+                    
+                default:
+                    System.out.println("Неверный выбор! Попробуйте снова.");
+                    break;
+            }
+            
+            System.out.println("\n" + "=" .repeat(50));
+            System.out.print("Нажмите Enter для продолжения...");
+            scanner.nextLine(); // очистка буфера
+            scanner.nextLine(); // ожидание нажатия Enter
+        }
         
-        // Задача 6
-        System.out.println("Задача 6 - Большая буква:");
-        System.out.println("isUpperCase('D'): " + isUpperCase('D'));
-        System.out.println("isUpperCase('q'): " + isUpperCase('q'));
-        System.out.println();
-        
-        // Задача 7
-        System.out.println("Задача 7 - Диапазон:");
-        System.out.println("isInRange(5, 1, 3): " + isInRange(5, 1, 3));
-        System.out.println("isInRange(2, 15, 33): " + isInRange(2, 15, 33));
-        System.out.println();
-        
-        // Задача 8
-        System.out.println("Задача 8 - Делитель:");
-        System.out.println("isDivisor(3, 6): " + isDivisor(3, 6));
-        System.out.println("isDivisor(2, 15): " + isDivisor(2, 15));
-        System.out.println();
-        
-        // Задача 9
-        System.out.println("Задача 9 - Равенство:");
-        System.out.println("isEqual(3, 3, 3): " + isEqual(3, 3, 3));
-        System.out.println("isEqual(2, 15, 2): " + isEqual(2, 15, 2));
-        System.out.println();
-        
-        // Задача 10
-        System.out.println("Задача 10 - Многократный вызов:");
-        int result = lastNumSum(5, 11);
-        result = lastNumSum(result, 123);
-        result = lastNumSum(result, 14);
-        result = lastNumSum(result, 1);
-        System.out.println("Многократный вызов: " + result);
-        System.out.println();
-        
-        // Задание 2
-        System.out.println("=== ЗАДАНИЕ 2 ===");
-        
-        // Задача 6
-        System.out.println("Задача 6 - Тройная сумма:");
-        System.out.println("sum3(5, 7, 2): " + sum3(5, 7, 2));
-        System.out.println("sum3(8, -1, 4): " + sum3(8, -1, 4));
-        System.out.println();
-        
-        // Задача 7
-        System.out.println("Задача 7 - Двойная сумма:");
-        System.out.println("sum2(5, 7): " + sum2(5, 7));
-        System.out.println("sum2(8, -1): " + sum2(8, -1));
-        System.out.println();
-        
-        // Задача 8
-        System.out.println("Задача 8 - Возраст:");
-        System.out.println("age(5): " + age(5));
-        System.out.println("age(31): " + age(31));
-        System.out.println("age(44): " + age(44));
-        System.out.println("age(12): " + age(12));
-        System.out.println();
-        
-        // Задача 9
-        System.out.println("Задача 9 - День недели:");
-        System.out.println("day(5): " + day(5));
-        System.out.println("day(1): " + day(1));
-        System.out.println("day(8): " + day(8));
-        System.out.println();
-        
-        // // Задача 10
-        // System.out.println("Задача 10 - Вывод дней недели:");
-        // String dayInput = getValidDayInput(scanner);
-        // System.out.print("Результат: ");
-        // printDays(dayInput);
-        // System.out.println();
-        
-        // Задание 3
-        System.out.println("=== ЗАДАНИЕ 3 ===");
-        
-        // Задача 6
-        System.out.println("Задача 6 - Одинаковость:");
-        System.out.println("equalNum(1111): " + equalNum(1111));
-        System.out.println("equalNum(1211): " + equalNum(1211));
-        System.out.println("equalNum(7): " + equalNum(7));
-        System.out.println();
-        
-        // Задача 7
-        System.out.println("Задача 7 - Квадрат:");
-        System.out.println("Квадрат 3x3:");
-        square(3);
-        System.out.println("Квадрат 4x4:");
-        square(4);
-        System.out.println();
-        
-        // Задача 8
-        System.out.println("Задача 8 - Левый треугольник:");
-        System.out.println("Треугольник высотой 4:");
-        leftTriangle(4);
-        System.out.println();
-        
-        // Задача 9
-        System.out.println("Задача 9 - Правый треугольник:");
-        System.out.println("Треугольник высотой 4:");
-        rightTriangle(4);
-        System.out.println();
-        
-        // Задача 10
-        System.out.println("Задача 10 - Угадайка:");
-        guessGame();
-        System.out.println();
-        
-        // Задание 4
-        System.out.println("=== ЗАДАНИЕ 4 ===");
-        
-        // Задача 6
-        System.out.println("Задача 6 - Реверс:");
-        int[] arr1 = {1, 2, 3, 4, 5};
-        System.out.println("Исходный массив: " + Arrays.toString(arr1));
-        reverse(arr1);
-        System.out.println("После reverse: " + Arrays.toString(arr1));
-        System.out.println();
-        
-        // Задача 7
-        System.out.println("Задача 7 - Возвратный реверс:");
-        int[] arr2 = {1, 2, 3, 4, 5};
-        int[] reversed = reverseBack(arr2);
-        System.out.println("Исходный массив: " + Arrays.toString(arr2));
-        System.out.println("После reverseBack: " + Arrays.toString(reversed));
-        System.out.println();
-        
-        // Задача 8
-        System.out.println("Задача 8 - Объединение:");
-        int[] arr3 = {1, 2, 3};
-        int[] arr4 = {7, 8, 9};
-        int[] concatenated = concat(arr3, arr4);
-        System.out.println("arr1: " + Arrays.toString(arr3));
-        System.out.println("arr2: " + Arrays.toString(arr4));
-        System.out.println("concat: " + Arrays.toString(concatenated));
-        System.out.println();
-        
-        // Задача 9
-        System.out.println("Задача 9 - Все вхождения:");
-        int[] arr5 = {1, 2, 3, 8, 2, 2, 9};
-        int[] found = findAll(arr5, 2);
-        System.out.println("Массив: " + Arrays.toString(arr5));
-        System.out.println("Индексы числа 2: " + Arrays.toString(found));
-        System.out.println();
-        
-        // Задача 10
-        System.out.println("Задача 10 - Удалить негатив:");
-        int[] arr6 = {1, 2, -3, 4, -2, 2, -5};
-        int[] positive = deleteNegative(arr6);
-        System.out.println("Исходный массив: " + Arrays.toString(arr6));
-        System.out.println("Без отрицательных: " + Arrays.toString(positive));
-        System.out.println();
-        
-        System.out.println("=== ВЫПОЛНЕНИЕ ЗАВЕРШЕНО ===");
         scanner.close();
     }
 }
